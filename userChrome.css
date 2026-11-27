@@ -1,5 +1,3 @@
-#urlbar-searchmode-switcher,
-#identity-box,
 #vertical-spacer,
 #page-action-buttons,
 #downloads-button,
@@ -12,6 +10,8 @@
 #PanelUI-menu-button,
 #sidebar-launcher-splitter,
 #tabs-newtab-button,
+#unified-extensions-button,
+.urlbar-go-button,
 .titlebar-button {
   display: none;
 }
