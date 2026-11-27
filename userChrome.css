@@ -11,6 +11,7 @@
 #stop-button,
 #home-button,
 #PanelUI-menu-button,
+#sidebar-launcher-splitter,
 .titlebar-button {
   display: none;
 }
@@ -37,8 +38,4 @@ body {
 
 #navigator-toolbox:hover, #navigator-toolbox:focus-within {
   margin-top: 0;
-}
-
-#sidebar-launcher-splitter {
-  display: none;
 }
