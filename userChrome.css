@@ -1,11 +1,6 @@
 #vertical-spacer,
-#downloads-button,
-#sidebar-button,
 #back-button,
 #forward-button,
-#reload-button,
-#stop-button,
-#home-button,
 #page-action-buttons,
 #unified-extensions-button,
 #PanelUI-menu-button,
@@ -20,7 +15,6 @@
 .buttons-wrapper {
   min-height: 0 !important;
   height: 0;
-  visibility: hidden;
 }
 
 body {
